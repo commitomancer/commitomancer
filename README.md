@@ -7,7 +7,7 @@
 <p align="center">
   <a href="#quem-conjura">Quem conjura</a> ·
   <a href="#o-ritual">O ritual</a> ·
-  <a href="#o-que-deixo-no-historico">Histórico</a>
+  <a href="#o-que-deixo-no-histórico">Histórico</a>
 </p>
 
 <p align="center">
